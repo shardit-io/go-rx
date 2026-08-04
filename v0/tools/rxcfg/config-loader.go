@@ -7,7 +7,7 @@ import (
 	"strings"
 
 	"github.com/ilyakaznacheev/cleanenv"
-	"github.com/init-go-rx/rx/v0/native-utils/rxflag"
+	"github.com/shardit-io/go-rx/v0/native-utils/rxflag"
 )
 
 func MustLoadPath[T any](configPath string) *T {
